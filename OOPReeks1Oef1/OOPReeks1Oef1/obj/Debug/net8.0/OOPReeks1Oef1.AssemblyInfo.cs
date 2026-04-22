@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OOPReeks1Oef1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+684dc8b8f6604322c562900f5ba4942569ec81ff")]
 [assembly: System.Reflection.AssemblyProductAttribute("OOPReeks1Oef1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OOPReeks1Oef1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

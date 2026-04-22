@@ -8,6 +8,8 @@ namespace OOPReeks1Oef1
 {
     internal class Auto
     {
+        //TEST
+
         //velden of fields of instance variabelen
         string _type;
         int _topsnelheid;
