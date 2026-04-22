@@ -1,0 +1,14 @@
+C:\Users\WardGestels\OneDrive - Sint-Franciscuscollege\2025-2026\Software\OOPOefeningen\OOPReeks1Oef1\OOPReeks1Oef1\bin\Debug\net8.0\OOPReeks1Oef1.exe
+C:\Users\WardGestels\OneDrive - Sint-Franciscuscollege\2025-2026\Software\OOPOefeningen\OOPReeks1Oef1\OOPReeks1Oef1\bin\Debug\net8.0\OOPReeks1Oef1.deps.json
+C:\Users\WardGestels\OneDrive - Sint-Franciscuscollege\2025-2026\Software\OOPOefeningen\OOPReeks1Oef1\OOPReeks1Oef1\bin\Debug\net8.0\OOPReeks1Oef1.runtimeconfig.json
+C:\Users\WardGestels\OneDrive - Sint-Franciscuscollege\2025-2026\Software\OOPOefeningen\OOPReeks1Oef1\OOPReeks1Oef1\bin\Debug\net8.0\OOPReeks1Oef1.dll
+C:\Users\WardGestels\OneDrive - Sint-Franciscuscollege\2025-2026\Software\OOPOefeningen\OOPReeks1Oef1\OOPReeks1Oef1\bin\Debug\net8.0\OOPReeks1Oef1.pdb
+C:\Users\WardGestels\OneDrive - Sint-Franciscuscollege\2025-2026\Software\OOPOefeningen\OOPReeks1Oef1\OOPReeks1Oef1\obj\Debug\net8.0\OOPReeks1Oef1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\WardGestels\OneDrive - Sint-Franciscuscollege\2025-2026\Software\OOPOefeningen\OOPReeks1Oef1\OOPReeks1Oef1\obj\Debug\net8.0\OOPReeks1Oef1.AssemblyInfoInputs.cache
+C:\Users\WardGestels\OneDrive - Sint-Franciscuscollege\2025-2026\Software\OOPOefeningen\OOPReeks1Oef1\OOPReeks1Oef1\obj\Debug\net8.0\OOPReeks1Oef1.AssemblyInfo.cs
+C:\Users\WardGestels\OneDrive - Sint-Franciscuscollege\2025-2026\Software\OOPOefeningen\OOPReeks1Oef1\OOPReeks1Oef1\obj\Debug\net8.0\OOPReeks1Oef1.csproj.CoreCompileInputs.cache
+C:\Users\WardGestels\OneDrive - Sint-Franciscuscollege\2025-2026\Software\OOPOefeningen\OOPReeks1Oef1\OOPReeks1Oef1\obj\Debug\net8.0\OOPReeks1Oef1.dll
+C:\Users\WardGestels\OneDrive - Sint-Franciscuscollege\2025-2026\Software\OOPOefeningen\OOPReeks1Oef1\OOPReeks1Oef1\obj\Debug\net8.0\refint\OOPReeks1Oef1.dll
+C:\Users\WardGestels\OneDrive - Sint-Franciscuscollege\2025-2026\Software\OOPOefeningen\OOPReeks1Oef1\OOPReeks1Oef1\obj\Debug\net8.0\OOPReeks1Oef1.pdb
+C:\Users\WardGestels\OneDrive - Sint-Franciscuscollege\2025-2026\Software\OOPOefeningen\OOPReeks1Oef1\OOPReeks1Oef1\obj\Debug\net8.0\OOPReeks1Oef1.genruntimeconfig.cache
+C:\Users\WardGestels\OneDrive - Sint-Franciscuscollege\2025-2026\Software\OOPOefeningen\OOPReeks1Oef1\OOPReeks1Oef1\obj\Debug\net8.0\ref\OOPReeks1Oef1.dll
